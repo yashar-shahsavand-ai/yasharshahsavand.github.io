@@ -50,6 +50,5 @@ I build systems that run entirely on local hardware.
 
 ## Contact
 
-Email: your_email_here
-GitHub: https://github.com/yourusername
-LinkedIn: your_linkedin_here
+Email: yasharshahsavand79@gmail.com
+GitHub: https://github.com/yashar-shahsavand-ai
